@@ -3,10 +3,378 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kitchen Cabinets - Premium Designs</title>
+    <meta name="description" content="Premium custom kitchen cabinets. Expert craftsmanship meets modern design. Get your free quote today." />
+    <title>Kitchen Cabinets - Premium Custom Designs</title>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- ========== Navigation ========== -->
+    <nav class="nav" id="nav">
+      <div class="container">
+        <a href="#hero" class="nav__logo">Kitchen Cabinets</a>
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========== Hero ========== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div>
+          <h1 class="hero__title">Premium Kitchen Cabinets</h1>
+          <p class="hero__text">
+            Transform your kitchen with our custom-designed, high-quality cabinets.
+            Expert craftsmanship meets modern design.
+          </p>
+          <a href="#contact" class="btn btn--primary">Get Your Quote</a>
+        </div>
+        <div class="hero__image">Hero Image</div>
+      </div>
+    </section>
+
+    <!-- ========== About ========== -->
+    <section class="section section--light" id="about">
+      <div class="container">
+        <h2 class="section__title">About Us</h2>
+
+        <div class="grid grid--2-align" style="margin-bottom: 64px;">
+          <div class="about__image">About Image</div>
+          <div class="about__text">
+            <p>
+              With over 20 years of experience in the kitchen cabinet industry, we pride ourselves
+              on delivering exceptional quality and customer service.
+            </p>
+            <p>
+              Our team of expert craftsmen works closely with you to bring your vision to life,
+              creating kitchens that are both beautiful and functional.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3 class="card__title">Quality Materials</h3>
+            <p class="card__text">We use premium woods and hardware for durability and aesthetics.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Custom Design</h3>
+            <p class="card__text">Every cabinet is tailored to your kitchen's unique dimensions and style.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Expert Installation</h3>
+            <p class="card__text">Our skilled team ensures perfect installation with minimal disruption.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Products ========== -->
+    <section class="section section--white" id="products">
+      <div class="container">
+        <h2 class="section__title">Our Products</h2>
+        <div class="grid grid--3">
+          <div class="product-card">
+            <div class="product-card__image">Product 1</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Modern Minimalist</h3>
+              <p class="product-card__text">Clean lines and contemporary design for modern kitchens</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image">Product 2</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Classic Oak</h3>
+              <p class="product-card__text">Timeless oak cabinets with traditional craftsmanship</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image">Product 3</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Luxury White</h3>
+              <p class="product-card__text">Elegant white finish with premium hardware</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image">Product 4</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Rustic Grey</h3>
+              <p class="product-card__text">Warm grey tones with rustic character and charm</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image">Product 5</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Dark Walnut</h3>
+              <p class="product-card__text">Sophisticated dark walnut finish for bold statements</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card__image">Product 6</div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Light Maple</h3>
+              <p class="product-card__text">Bright and airy natural maple for open spaces</p>
+              <a href="#contact" class="btn btn--primary btn--full">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Services ========== -->
+    <section class="section section--light" id="services">
+      <div class="container">
+        <h2 class="section__title">Our Services</h2>
+        <div class="grid grid--3">
+          <div class="service-card">
+            <div class="service-card__icon">📐</div>
+            <h3 class="service-card__title">Custom Design</h3>
+            <p class="service-card__text">Personalized design consultation to match your style and needs</p>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">🛠️</div>
+            <h3 class="service-card__title">Installation</h3>
+            <p class="service-card__text">Professional installation by our experienced team</p>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">🔧</div>
+            <h3 class="service-card__title">Maintenance</h3>
+            <p class="service-card__text">Ongoing support and maintenance services</p>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">💡</div>
+            <h3 class="service-card__title">Renovation</h3>
+            <p class="service-card__text">Complete kitchen renovation from concept to completion</p>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">🎨</div>
+            <h3 class="service-card__title">Color Selection</h3>
+            <p class="service-card__text">Expert guidance on colors and finishes</p>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">💰</div>
+            <h3 class="service-card__title">Flexible Pricing</h3>
+            <p class="service-card__text">Options for every budget</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Portfolio ========== -->
+    <section class="section section--white" id="portfolio">
+      <div class="container">
+        <h2 class="section__title">Portfolio</h2>
+        <div class="grid grid--3">
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Modern Kitchen Renovation</h3>
+              <p class="portfolio-card__client">By Johnson Family</p>
+              <p class="portfolio-card__text">Complete renovation with sleek modern cabinets</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Farmhouse Style Update</h3>
+              <p class="portfolio-card__client">By Smith Residence</p>
+              <p class="portfolio-card__text">Classic farmhouse cabinets with open shelving</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Contemporary Design</h3>
+              <p class="portfolio-card__client">By Downtown Loft</p>
+              <p class="portfolio-card__text">Minimalist cabinets for urban living</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Traditional Kitchen</h3>
+              <p class="portfolio-card__client">By Heritage Home</p>
+              <p class="portfolio-card__text">Custom traditional cabinetry restoration</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Luxury Kitchen</h3>
+              <p class="portfolio-card__client">By Waterfront Estate</p>
+              <p class="portfolio-card__text">High-end cabinets with premium finishes</p>
+            </div>
+          </div>
+          <div class="portfolio-card">
+            <div class="portfolio-card__images">
+              <div class="portfolio-card__before">Before</div>
+              <div class="portfolio-card__after">After</div>
+            </div>
+            <div class="portfolio-card__body">
+              <h3 class="portfolio-card__title">Compact Kitchen</h3>
+              <p class="portfolio-card__client">By City Apartment</p>
+              <p class="portfolio-card__text">Space-saving smart cabinetry solutions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section class="section section--light" id="contact">
+      <div class="container">
+        <h2 class="section__title">Get Your Free Quote</h2>
+        <div class="grid grid--2">
+          <!-- Contact Info -->
+          <div class="contact__info">
+            <h3>Contact Information</h3>
+            <div class="contact__info-item">
+              <h4>Phone</h4>
+              <p>(555) 123-4567</p>
+            </div>
+            <div class="contact__info-item">
+              <h4>Email</h4>
+              <p>info@kitchencabinets.com</p>
+            </div>
+            <div class="contact__info-item">
+              <h4>Address</h4>
+              <p>123 Main Street<br />Your City, ST 12345</p>
+            </div>
+            <div class="contact__info-item">
+              <h4>Hours</h4>
+              <p>
+                Monday - Friday: 9am - 6pm<br />
+                Saturday: 10am - 4pm<br />
+                Sunday: Closed
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="form" id="contactForm">
+            <div class="form__group">
+              <label for="name" class="form__label">Full Name</label>
+              <input type="text" id="name" name="name" required class="form__input" />
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email</label>
+              <input type="email" id="email" name="email" required class="form__input" />
+            </div>
+            <div class="form__group">
+              <label for="phone" class="form__label">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form__input" />
+            </div>
+            <div class="form__group">
+              <label for="projectType" class="form__label">Project Type</label>
+              <select id="projectType" name="projectType" class="form__select">
+                <option value="">Select a project type</option>
+                <option value="new">New Installation</option>
+                <option value="renovation">Renovation</option>
+                <option value="replacement">Replacement</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__textarea"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Quote Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <h3 class="footer__title">Kitchen Cabinets</h3>
+            <p class="footer__text">Premium custom kitchen cabinets for your home.</p>
+          </div>
+          <div>
+            <h3 class="footer__title">Quick Links</h3>
+            <div class="footer__links">
+              <a href="#about">About</a>
+              <a href="#products">Products</a>
+              <a href="#services">Services</a>
+              <a href="#portfolio">Portfolio</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer__title">Connect</h3>
+            <div class="footer__links">
+              <a href="tel:5551234567">(555) 123-4567</a>
+              <a href="mailto:info@kitchencabinets.com">info@kitchencabinets.com</a>
+            </div>
+            <div class="footer__social">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>&copy; 2026 Kitchen Cabinets. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========== JavaScript ========== -->
+    <script>
+      // Mobile menu toggle
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+
+      navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+
+      // Close mobile menu when a link is clicked
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+        });
+      });
+
+      // Contact form submission
+      const contactForm = document.getElementById('contactForm');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you! We will contact you soon.');
+        contactForm.reset();
+      });
+    </script>
+
   </body>
 </html>

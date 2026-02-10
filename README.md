@@ -1,14 +1,15 @@
 # Kitchen Cabinets Business Website
 
-A modern, single-page website for a kitchen cabinet business built with React, Vite, and Tailwind CSS.
+A modern, single-page website for a kitchen cabinet business built with plain HTML and CSS. No frameworks, no build tools, no dependencies.
 
 ## Features
 
-- **Fixed Navigation**: Menu stays available on every section
+- **Fixed Navigation**: Menu stays visible on every section
 - **Responsive Design**: 1-3 column layouts that work on mobile, tablet, and desktop
 - **Smooth Scrolling**: Seamless navigation between sections
 - **Professional Styling**: Modern design with consistent branding
-- **Mobile-Friendly**: Responsive hamburger menu for mobile devices
+- **Mobile-Friendly**: Hamburger menu for mobile devices
+- **Zero Dependencies**: No npm, no Node.js, no build step
 
 ## Sections
 
@@ -20,216 +21,99 @@ A modern, single-page website for a kitchen cabinet business built with React, V
 - **Contact**: Quote request form and contact information
 - **Footer**: Company info and quick links
 
-## Prerequisites
-
-Before you begin, make sure you have the following installed on your system:
-
-- **Node.js** (v16 or higher) - [Download here](https://nodejs.org/)
-- **npm** (comes with Node.js) or **yarn**
-- **Git** - [Download here](https://git-scm.com/)
-
-To verify you have Node.js and npm installed, run:
-```bash
-node --version
-npm --version
-```
-
 ## Getting Started
 
-### 1. Clone the Repository
+### Option 1: Open Directly
+
+Simply double-click `index.html` in your file browser. The website will open in your default browser.
+
+### Option 2: Use a Local Server (recommended)
+
+Using Python (built into macOS/Linux):
+```bash
+python3 -m http.server 8000
+```
+Then open `http://localhost:8000` in your browser.
+
+Using VS Code:
+1. Install the "Live Server" extension
+2. Right-click `index.html` → "Open with Live Server"
+
+### Option 3: Clone from GitHub
 
 ```bash
 git clone <repository-url>
 cd sawnova_website
 ```
-
-### 2. Install Dependencies
-
-```bash
-npm install
-```
-
-This will install all required packages:
-- React
-- React DOM
-- Vite
-- Tailwind CSS
-- PostCSS & Autoprefixer
-
-### 3. Start the Development Server
-
-```bash
-npm run dev
-```
-
-The website will automatically open in your browser at `http://localhost:3000`
-
-You should see:
-- A dark header with navigation menu
-- Multiple sections with content
-- Professional styling with gold accents
-- Fully responsive layout
-
-### 4. Stop the Development Server
-
-Press `Ctrl+C` in your terminal to stop the development server.
-
-## Development Commands
-
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server (with hot reload) |
-| `npm run build` | Create optimized production build |
-| `npm run preview` | Preview production build locally |
-
-## Building for Production
-
-When you're ready to deploy:
-
-```bash
-npm run build
-```
-
-This creates an optimized production build in the `dist/` folder. The build includes:
-- Minified JavaScript and CSS
-- Image optimization
-- Code splitting
-
-### Preview the Production Build
-
-```bash
-npm run preview
-```
-
-This starts a local server showing exactly what will be deployed.
+Then open `index.html` in your browser.
 
 ## Project Structure
 
 ```
 sawnova_website/
-├── src/
-│   ├── components/
-│   │   ├── Navigation.jsx    # Fixed navigation menu with mobile support
-│   │   ├── Hero.jsx          # Hero/Banner section
-│   │   ├── About.jsx         # About Us section with features
-│   │   ├── Products.jsx      # Products gallery (3-column responsive)
-│   │   ├── Services.jsx      # Services section (3-column responsive)
-│   │   ├── Portfolio.jsx     # Before/After portfolio (3-column responsive)
-│   │   ├── Contact.jsx       # Contact form & information
-│   │   └── Footer.jsx        # Footer with links
-│   ├── App.jsx               # Main app component
-│   ├── main.jsx              # React entry point
-│   └── index.css             # Global styles (Tailwind imports)
-├── index.html                # HTML entry point
-├── package.json              # Project dependencies & scripts
-├── vite.config.js            # Vite configuration
-├── tailwind.config.js        # Tailwind CSS configuration
-├── postcss.config.js         # PostCSS configuration
-└── README.md                 # This file
+├── index.html        # Main HTML page (all sections)
+├── css/
+│   └── styles.css    # All styles (responsive included)
+├── README.md         # This file
+├── COPILOT_PROMPT.md # Original project prompt
+└── .gitignore        # Git ignore rules
 ```
 
 ## Customization
 
 ### Update Company Information
 
-Edit `src/components/` files to customize:
-- **Navigation.jsx**: Change "Kitchen Cabinets" to your company name
-- **Hero.jsx**: Update headline and CTA button text
-- **About.jsx**: Replace company description and features
-- **Products.jsx**: Add your cabinet designs and descriptions
-- **Services.jsx**: List your specific services
-- **Portfolio.jsx**: Add your project before/after photos
-- **Contact.jsx**: Update phone, email, address, and hours
-- **Footer.jsx**: Update social media links and company info
+Edit `index.html` directly:
+- Search for "Kitchen Cabinets" to find the company name
+- Update phone, email, address in the Contact section
+- Modify products, services, and portfolio items
+- Change social media links in the Footer
 
 ### Customize Colors
 
-Edit `tailwind.config.js` to change brand colors:
+Edit the CSS variables at the top of `css/styles.css`:
 
-```javascript
-theme: {
-  extend: {
-    colors: {
-      primary: '#2d3436',    // Dark grey - header, text
-      secondary: '#d4a574',  // Gold - accents, buttons
-      light: '#f5f5f5',      // Light grey - backgrounds
-    },
-  },
-},
+```css
+:root {
+  --color-primary: #2d3436;    /* Dark grey - header, text */
+  --color-secondary: #d4a574;  /* Gold - accents, buttons */
+  --color-light: #f5f5f5;      /* Light grey - backgrounds */
+}
 ```
 
-Change these hex codes to match your brand colors.
+Change these values to match your brand colors. All elements will update automatically.
 
 ### Add Images
 
-1. Create an `src/assets/` folder
-2. Add your images there
-3. Import and use in components:
+Replace the placeholder divs with real images:
+```html
+<!-- Change this: -->
+<div class="hero__image">Hero Image</div>
 
-```javascript
-import cabinetImage from '../assets/cabinet.jpg'
-
-// In JSX:
-<img src={cabinetImage} alt="Description" />
+<!-- To this: -->
+<img src="images/hero.jpg" alt="Beautiful kitchen" class="hero__image" />
 ```
 
-## Troubleshooting
+Create an `images/` folder and add your photos there.
 
-### Styles Not Loading?
+## Deployment
 
-If the page appears unstyled (white page, no colors):
-
-1. Clear browser cache: `Cmd+Shift+Delete` (Mac) or `Ctrl+Shift+Delete` (Windows)
-2. Hard refresh: `Cmd+Shift+R` (Mac) or `Ctrl+Shift+R` (Windows)
-3. Restart dev server:
-   ```bash
-   # Press Ctrl+C to stop
-   npm run dev
-   ```
-
-### Port Already in Use?
-
-If port 3000 is already in use, Vite will automatically use the next available port. Check the terminal output for the correct URL.
-
-### Dependencies Issues?
-
-Try deleting and reinstalling:
-
-```bash
-rm -rf node_modules package-lock.json
-npm install
-npm run dev
-```
-
-## Deployment Options
-
-### Vercel (Recommended - Free & Easy)
+### GitHub Pages (Free)
 
 1. Push your code to GitHub
-2. Connect repository to [Vercel](https://vercel.com/)
-3. Vercel automatically detects React + Vite
-4. Deploy with one click
+2. Go to Settings → Pages
+3. Set source to "main" branch
+4. Your site is live at `https://username.github.io/sawnova_website/`
 
-### Netlify
+### Netlify (Free)
 
-1. Build locally: `npm run build`
-2. Go to [Netlify](https://netlify.com/)
-3. Drag & drop the `dist/` folder
-4. Your site is live!
+1. Go to [netlify.com](https://netlify.com)
+2. Drag & drop your project folder
+3. Your site is live instantly
 
-### Traditional Hosting
+### Any Web Host
 
-1. Run `npm run build` to create `dist/` folder
-2. Upload `dist/` folder contents to your web host
-3. Set up to serve `index.html` for all routes
-
-## Technologies Used
-
-- **React** - UI library for building components
-- **Vite** - Fast build tool and development server
-- **Tailwind CSS v4** - Utility-first CSS framework
-- **PostCSS** - CSS processing with autoprefixer
-- **Node.js** - JavaScript runtime
+Upload `index.html` and the `css/` folder to your web host. No build step needed.
 
 ## Browser Support
 
@@ -239,21 +123,12 @@ npm run dev
 - Edge (latest)
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
-## Performance Tips
+## Technologies Used
 
-- Optimize images before uploading (use tools like [TinyPNG](https://tinypng.com/))
-- Use lazy loading for portfolio images
-- Enable gzip compression on your hosting
-- Consider using a CDN for images
+- **HTML5**: Semantic markup
+- **CSS3**: Grid, Flexbox, CSS Variables, Media Queries
+- **Vanilla JavaScript**: Mobile menu toggle and form handling
 
 ## License
 
 ISC
-
-## Support
-
-For issues or questions, create an issue in the GitHub repository.
-
-## Version History
-
-- **v1.0.0** (Feb 2026) - Initial release with all sections and responsive design

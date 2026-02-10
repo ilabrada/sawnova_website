@@ -31,3 +31,4 @@ Please help me:
 6. Make it professional and modern
 
 I want the code to be clean, well-organized, and easy to maintain.
+I want it build using plain HTML plus CSS for simplicity, speed and best SEO.

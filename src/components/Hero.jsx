@@ -11,7 +11,7 @@ export default function Hero() {
               Transform your kitchen with our custom-designed, high-quality cabinets. 
               Expert craftsmanship meets modern design.
             </p>
-            <button className="bg-secondary text-primary px-8 py-3 rounded-lg font-bold text-lg hover:bg-opacity-90 transition-all">
+            <button className="bg-secondary text-primary px-8 py-3 rounded-lg font-bold text-lg hover:opacity-90 transition-all">
               Get Your Quote
             </button>
           </div>

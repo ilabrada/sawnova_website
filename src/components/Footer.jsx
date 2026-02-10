@@ -38,7 +38,7 @@ export default function Footer() {
 
         <div className="border-t border-gray-700 pt-8">
           <p className="text-center text-gray-400">
-            &copy; 2024 Kitchen Cabinets. All rights reserved.
+            &copy; 2026 Kitchen Cabinets. All rights reserved.
           </p>
         </div>
       </div>

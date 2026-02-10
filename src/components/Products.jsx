@@ -52,7 +52,7 @@ export default function Products() {
               <div className="p-6">
                 <h3 className="text-xl font-bold text-primary mb-2">{product.name}</h3>
                 <p className="text-gray-600 mb-4">{product.description}</p>
-                <button className="w-full bg-secondary text-primary py-2 rounded font-semibold hover:bg-opacity-90 transition-all">
+                <button className="w-full bg-secondary text-primary py-2 rounded font-semibold hover:opacity-90 transition-all">
                   View Details
                 </button>
               </div>

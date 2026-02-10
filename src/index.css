@@ -1,30 +1,9 @@
 @import "tailwindcss";
 
-:root {
+@theme {
   --color-primary: #2d3436;
   --color-secondary: #d4a574;
   --color-light: #f5f5f5;
-}
-
-@layer components {
-  .bg-primary {
-    @apply bg-[#2d3436];
-  }
-  .bg-secondary {
-    @apply bg-[#d4a574];
-  }
-  .bg-light {
-    @apply bg-[#f5f5f5];
-  }
-  .text-primary {
-    @apply text-[#2d3436];
-  }
-  .text-secondary {
-    @apply text-[#d4a574];
-  }
-  .text-light {
-    @apply text-[#f5f5f5];
-  }
 }
 
 html {
